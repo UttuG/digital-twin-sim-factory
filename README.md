@@ -7,7 +7,7 @@ A React-based interactive factory floor simulation and monitoring system with AI
 Watch the demo of the digital twin in action:
 
 <video width="640" height="360" controls>
-  <source src="UOK Automation Origin.mp4" type="video/mp4">
+  <source src="/UOK Automation Origin.mp4" type="video/mp4">
 </video>
 
 ## Features
