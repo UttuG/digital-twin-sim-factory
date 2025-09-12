@@ -2,6 +2,15 @@
 
 A React-based interactive factory floor simulation and monitoring system with AI-powered layout generation capabilities.
 
+## Demo Video
+
+Watch the demo of the digital twin in action:
+
+<video width="640" height="360" controls>
+  <source src="UOK Automation Origin.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
 ## Features
 
 - **Interactive Factory Floor**: Visual representation of machines, conveyors, and logistics components
